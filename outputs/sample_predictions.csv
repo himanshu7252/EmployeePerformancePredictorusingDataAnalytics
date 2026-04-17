@@ -1,0 +1,31 @@
+employee_id,department,job_role,training_hours_last_year,project_success_rate,performance_category,predicted_performance
+EMP10000,Engineering,Software Engineer,32.52,0.556,Medium,Medium
+EMP10001,Operations,Operations Manager,0.26,0.436,Medium,Medium
+EMP10002,Operations,Process Analyst,41.26,0.514,Medium,Medium
+EMP10003,Finance,Financial Analyst,36.05,0.614,Medium,Medium
+EMP10004,Operations,Operations Manager,22.72,0.344,Medium,Medium
+EMP10005,Sales,Sales Executive,23.09,0.512,Medium,Medium
+EMP10006,Sales,Sales Executive,29.84,0.539,Medium,Medium
+EMP10007,Sales,Account Manager,36.41,0.73,Medium,High
+EMP10008,HR,HR Specialist,20.56,0.479,Medium,Medium
+EMP10009,Engineering,Data Analyst,7.93,0.363,Medium,Low
+EMP10010,HR,Recruiter,48.04,0.646,Medium,Medium
+EMP10011,Sales,Account Manager,37.16,0.559,Medium,Medium
+EMP10012,Engineering,Data Analyst,28.825,0.816,High,High
+EMP10013,Sales,Account Manager,30.06,0.598,Medium,Medium
+EMP10014,Engineering,Software Engineer,33.11,0.532,Medium,Medium
+EMP10015,Finance,Financial Analyst,49.01,0.909,High,High
+EMP10016,Operations,Process Analyst,8.14,0.472,Medium,Medium
+EMP10017,Sales,Sales Executive,18.49,0.574,Medium,Medium
+EMP10018,Marketing,Content Strategist,28.65,0.84,High,High
+EMP10019,Marketing,Marketing Specialist,25.99,0.681,Medium,Medium
+EMP10020,HR,Recruiter,42.31,0.702,High,High
+EMP10021,HR,Recruiter,11.8,0.833,Medium,High
+EMP10022,Marketing,Marketing Specialist,9.21,0.437,Low,Low
+EMP10023,Support,Customer Success,18.68,0.575,Medium,Medium
+EMP10024,Finance,Financial Analyst,36.14,0.752,High,High
+EMP10025,Operations,Operations Manager,31.02,0.398,Medium,Medium
+EMP10026,Finance,Accountant,41.81,0.698,Medium,Medium
+EMP10027,Engineering,Data Analyst,21.94,0.418,Low,Low
+EMP10028,Finance,Accountant,30.3,0.577,Low,Low
+EMP10029,HR,HR Specialist,40.3,0.833,High,High

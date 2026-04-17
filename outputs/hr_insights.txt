@@ -1,0 +1,25 @@
+Employee Performance Predictor - HR Insight Summary
+==========================================================
+Total employees analyzed: 1500
+
+Predicted performance mix:
+- High: 34.60%
+- Medium: 52.60%
+- Low: 12.80%
+
+Top departments by predicted high performer rate:
+- Operations: 37.73% high performers
+- Marketing: 35.26% high performers
+- HR: 34.65% high performers
+
+Average training hours by predicted segment:
+- High: 35.92
+- Medium: 25.92
+- Low: 20.41
+
+Potential at-risk employees requiring intervention: 140
+
+Recommended actions:
+- Prioritize coaching plans for low performers with high absenteeism.
+- Replicate training practices from high performer departments.
+- Monitor overtime pressure and work-life balance for retention planning.
